@@ -105,45 +105,50 @@ const initialUltra = readUltra();
 const initialDark = resolveDark(initialMode, systemPrefersDark());
 applyDom(initialDark, initialUltra && initialDark);
 
+// 航海家 · 暗夜紫主题：全局主色 + 带紫调的深色底
+const PRIMARY_COLOR = '#7c3aed';
+
 const DARK_TOKENS = {
-  colorBgBase: '#1a1b1f',
-  colorBgLayout: '#1a1b1f',
-  colorBgContainer: '#23252b',
-  colorBgElevated: '#2d2f37',
+  colorPrimary: PRIMARY_COLOR,
+  colorBgBase: '#16141f',
+  colorBgLayout: '#16141f',
+  colorBgContainer: '#201d2c',
+  colorBgElevated: '#2a2639',
 };
 const ULTRA_DARK_TOKENS = {
-  colorBgBase: '#000',
-  colorBgLayout: '#000',
-  colorBgContainer: '#101013',
-  colorBgElevated: '#1a1a1e',
+  colorPrimary: PRIMARY_COLOR,
+  colorBgBase: '#050409',
+  colorBgLayout: '#050409',
+  colorBgContainer: '#0f0d16',
+  colorBgElevated: '#191624',
 };
 const DARK_LAYOUT_TOKENS = {
-  bodyBg: '#1a1b1f',
-  headerBg: '#15161a',
+  bodyBg: '#16141f',
+  headerBg: '#111019',
   headerColor: '#ffffff',
-  footerBg: '#1a1b1f',
-  siderBg: '#15161a',
-  triggerBg: '#23252b',
+  footerBg: '#16141f',
+  siderBg: '#100e18',
+  triggerBg: '#201d2c',
   triggerColor: '#ffffff',
 };
 const ULTRA_DARK_LAYOUT_TOKENS = {
-  bodyBg: '#000',
-  headerBg: '#050507',
+  bodyBg: '#050409',
+  headerBg: '#030207',
   headerColor: '#ffffff',
-  footerBg: '#000',
-  siderBg: '#050507',
-  triggerBg: '#1a1a1e',
+  footerBg: '#050409',
+  siderBg: '#030207',
+  triggerBg: '#191624',
   triggerColor: '#ffffff',
 };
 const DARK_MENU_TOKENS = {
-  darkItemBg: '#15161a',
-  darkSubMenuItemBg: '#1a1b1f',
-  darkPopupBg: '#23252b',
+  darkItemBg: '#100e18',
+  darkSubMenuItemBg: '#16141f',
+  darkPopupBg: '#201d2c',
 };
 const ULTRA_DARK_MENU_TOKENS = {
-  darkItemBg: '#050507',
-  darkSubMenuItemBg: '#000',
-  darkPopupBg: '#101013',
+  darkItemBg: '#030207',
+  darkSubMenuItemBg: '#050409',
+  darkPopupBg: '#0f0d16',
 };
 const DARK_CARD_TOKENS = {
   colorBorderSecondary: 'rgba(255, 255, 255, 0.06)',
@@ -156,6 +161,7 @@ const STATISTIC_TOKENS = {
   titleFontSize: 11,
 };
 const LIGHT_CONTRAST_TOKENS = {
+  colorPrimary: PRIMARY_COLOR,
   colorTextDescription: 'rgba(0, 0, 0, 0.58)',
   colorTextTertiary: 'rgba(0, 0, 0, 0.58)',
   colorTextPlaceholder: '#767676',
@@ -164,9 +170,9 @@ const LIGHT_CONTRAST_TOKENS = {
   colorSuccessText: '#237804',
 };
 const LIGHT_BUTTON_TOKENS = {
-  colorPrimary: '#0958d9',
-  colorPrimaryHover: '#2468e5',
-  colorPrimaryActive: '#073ea8',
+  colorPrimary: PRIMARY_COLOR,
+  colorPrimaryHover: '#6d28d9',
+  colorPrimaryActive: '#5b21b6',
 };
 
 // hashed:false drops the `:where(.css-<hash>)` wrapper antd puts around every
