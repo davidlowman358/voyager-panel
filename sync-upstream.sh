@@ -88,8 +88,10 @@ fi
 
 # 7. 下一步提示
 echo
-log "同步完成。接下来："
-echo "  1) cd frontend && npm ci && npm run build && cd .."
-echo "  2) 编译 Go 二进制，按原版格式打 x-ui-linux-*.tar.gz + .sha256"
-echo "  3) 发 Release（tag 如 v3.12.0），上传安装包"
-echo "  4) 已部署的用户执行 x-ui update 即可升级（地址已指向你的仓库）"
+log "同步完成。接下来（编译/打包由 GitHub Actions 自动完成，无需手动）："
+echo "  1) 把本目录(3x-ui)的改动同步到可推送目录 voyager-panel-repo："
+echo "     cd .. && rsync -a --delete --exclude=.git --exclude=node_modules --exclude=internal/web/dist 3x-ui/ voyager-panel-repo/"
+echo "  2) cd voyager-panel-repo && git add -A && git commit -m '同步上游 vX.Y.Z' && git push origin main"
+echo "  3) 打新 tag 并推送： git tag -a vX.Y.Z -m '...' && git push origin vX.Y.Z"
+echo "     → Actions 自动编译、生成正式版 Release（prerelease=false）"
+echo "  4) 服务器执行 x-ui update 即可升级（地址已指向你的仓库）"
