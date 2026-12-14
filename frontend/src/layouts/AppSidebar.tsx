@@ -399,6 +399,16 @@ export default function AppSidebar({ confirmLeave }: AppSidebarProps = {}) {
           onClick={onMenuClick}
         />
         <div className="sider-footer">
+          <a
+            className="sider-contact"
+            href="https://t.me/lowman1888"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Telegram 客服"
+          >
+            <TelegramFilled aria-hidden />
+            {!railCollapsed && <span>联系客服</span>}
+          </a>
         </div>
       </Layout.Sider>
 
@@ -482,6 +492,16 @@ export default function AppSidebar({ confirmLeave }: AppSidebarProps = {}) {
           }}
         />
         <div className="drawer-footer">
+          <a
+            className="sider-contact"
+            href="https://t.me/lowman1888"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Telegram 客服"
+          >
+            <TelegramFilled aria-hidden />
+            <span>联系客服</span>
+          </a>
         </div>
       </Drawer>
 

@@ -342,6 +342,42 @@
   margin-bottom: 0;
 }
 
+.login-contact {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-border);
+}
+
+.login-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: 9px;
+  border: 1px solid var(--color-border);
+  background: var(--bg-card);
+  color: var(--color-text);
+  font-size: 12.5px;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.login-contact a .anticon {
+  font-size: 16px;
+  color: var(--color-accent);
+}
+
+.login-contact a:hover,
+.login-contact a:focus-visible {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  outline: none;
+}
+
 .login-sponsor {
   margin-top: 20px;
 }

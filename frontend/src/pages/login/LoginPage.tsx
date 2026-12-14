@@ -19,6 +19,7 @@ import {
   MoonFilled,
   MoonOutlined,
   SunOutlined,
+  TelegramFilled,
   TranslationOutlined,
   UserOutlined,
 } from '@ant-design/icons';
@@ -238,6 +239,17 @@ export default function LoginPage() {
                     </Form.Item>
                   </Form>
                 </FormProvider>
+                <div className="login-contact">
+                  <a
+                    href="https://t.me/lowman1888"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Telegram 客服"
+                  >
+                    <TelegramFilled aria-hidden />
+                    <span>联系客服</span>
+                  </a>
+                </div>
               </div>
             )}
           </div>
